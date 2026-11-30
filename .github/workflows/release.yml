@@ -1,0 +1,8 @@
+name: release (consumer)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release:
+    uses: Stavin13/gha-mutable-ref-helper/.github/workflows/publish.yaml@v1
